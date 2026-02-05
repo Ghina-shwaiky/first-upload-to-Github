@@ -1,0 +1,3037 @@
+@media (max-width:304px) {
+
+    /* nav  */
+    nav {
+        padding: 0 35px;
+        height: 64px;
+    }
+
+    nav ul {
+        display: none;
+    }
+
+    .menu-icon {
+        display: flex;
+    }
+
+    /* end nav  */
+
+    /* hero  */
+    .hero {
+        padding: 0 35px;
+        padding-top: 160px;
+        flex-direction: column;
+    }
+
+    .hero img {
+        width: 260px;
+    }
+
+    .hero .text-container .text {
+        font-size: 20px;
+    }
+
+    .hero .text-container .animation-text {
+        height: 120px;
+
+    }
+
+    .hero .text-container .animation-text li {
+        font-size: 20px;
+    }
+
+    /* end hero  */
+
+    /* services  */
+
+    .services {
+        padding: 95px 35px;
+    }
+
+    .services .services_container {
+        flex-direction: column;
+    }
+
+    .services h2 {
+        font-size: 32px;
+    }
+
+    .services img {
+        width: 100px;
+        height: 100px;
+    }
+
+    /* end services  */
+
+    /* search engin  */
+
+    .search_engin {
+        padding: 0 35px;
+        padding-top: 95px;
+        flex-direction: column;
+    }
+
+    /* end search engin  */
+
+    /* Case Study  */
+    .case_study {
+        padding: 0 35px;
+        padding-top: 95px;
+    }
+
+    .case_study .images {
+        grid-template-columns: 1fr;
+    }
+
+    .case_study .overlay h4 {
+        font-size: 20px;
+    }
+
+    .case_study .overlay::before {
+        top: 10px;
+    }
+
+    .case_study .overlay::after {
+        bottom: 10px;
+    }
+
+    /* end Case Study  */
+
+    /* Pricing Plans  */
+    .pricing {
+        padding: 0 35px;
+        padding-top: 95px;
+    }
+
+    .pricing .pricing_cards {
+        flex-direction: column;
+    }
+
+    .pricing .card {
+        width: 225px;
+    }
+
+    .pricing .card .card_content {
+        height: 250px;
+        padding-top: 20px;
+    }
+
+    /* end Pricing Plans  */
+
+    /* our team  */
+    .ourteam {
+        padding: 0 35px;
+        padding-top: 95px;
+
+    }
+
+    .ourteam .team-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .ourteam .team-card {
+        height: 406px;
+    }
+
+    .ourteam .team-card img {
+        height: 208px;
+    }
+
+    /* end our team  */
+
+    /* image slider  */
+    .image-slider {
+        width: 225px;
+        padding: 0 35px;
+        padding-top: 95px;
+
+    }
+
+    /* end image slider  */
+
+    /* testimonial */
+
+    .testimonial {
+        padding: 0 35px;
+        padding-top: 95px;
+    }
+
+    .testimonial .clouds {
+        flex-direction: column;
+    }
+
+    .testimonial .cloud1 {
+        width: 160px;
+        height: 140px;
+        position: relative;
+        top: 80px;
+        left: 35px;
+    }
+
+    .testimonial .cloud2 {
+        width: 230px;
+        height: 190px;
+    }
+
+    .testimonial .cloud2 p {
+        position: relative;
+        top: 40px;
+        left: 10px;
+        font-size: 15px;
+    }
+
+    .testimonial .cloud1::after {
+        font-size: 160px;
+    }
+
+    .testimonial .cloud2 .slider-dots {
+        display: none;
+    }
+
+    /* end testimonial */
+
+    /* Quote  */
+    .quote {
+        padding: 0 35px;
+        padding-top: 95px;
+
+    }
+
+    .quote input[type="text"],
+    .quote input[type="email"],
+    .quote input[type="tel"],
+    .quote input[type="url"] {
+        width: 240px;
+        height: 65px;
+        padding-left: 32px;
+    }
+
+    .gh {
+        flex-direction: column;
+    }
+
+    .quote textarea {
+        width: 240px;
+        height: 121px;
+    }
+
+    .quote input[type="submit"] {
+        width: 240px;
+    }
+
+    /* end Quote  */
+
+    /* contact  */
+    .contact {
+        padding: 80px 35px;
+        margin-top: 95px;
+    }
+
+    .contact .contact-container {
+        flex-direction: column;
+        justify-content: flex-start;
+        align-items: start;
+        gap: 58px;
+    }
+
+    /* end contact  */
+
+    /* footer  */
+    footer {
+        padding: 0 40px;
+        padding-top: 15px;
+        padding-bottom: 32px;
+    }
+
+    footer .footer-container {
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 25px;
+    }
+
+    footer .footer-container h3 {
+        text-align: center;
+    }
+
+    footer .go_back {
+        width: 40px;
+        height: 40px;
+        position: fixed;
+        left: 240px;
+        bottom: 20px;
+    }
+
+    /*end  footer  */
+}
+
+
+@media (min-width:305px) and (max-width:320px) {
+
+    /* nav  */
+    nav {
+        padding: 0 35px;
+        height: 64px;
+    }
+
+    nav ul {
+        display: none;
+    }
+
+    .menu-icon {
+        display: flex;
+    }
+
+    /* end nav  */
+
+    /* hero  */
+    .hero {
+        padding: 0 35px;
+        padding-top: 160px;
+        flex-direction: column;
+    }
+
+    .hero img {
+        width: 260px;
+    }
+
+    .hero .text-container .text {
+        font-size: 20px;
+    }
+
+    .hero .text-container .animation-text {
+        height: 120px;
+
+    }
+
+    .hero .text-container .animation-text li {
+        font-size: 20px;
+    }
+
+    /* end hero  */
+
+    /* services  */
+
+    .services {
+        padding: 95px 35px;
+    }
+
+    .services .services_container {
+        flex-direction: column;
+    }
+
+    .services h2 {
+        font-size: 32px;
+    }
+
+    .services img {
+        width: 100px;
+        height: 100px;
+    }
+
+    /* end services  */
+
+    /* search engin  */
+
+    .search_engin {
+        padding: 0 35px;
+        padding-top: 95px;
+        flex-direction: column;
+    }
+
+    /* end search engin  */
+
+    /* Case Study  */
+    .case_study {
+        padding: 0 35px;
+        padding-top: 95px;
+    }
+
+    .case_study .images {
+        grid-template-columns: 1fr;
+    }
+
+    .case_study .overlay h4 {
+        font-size: 20px;
+    }
+
+    .case_study .overlay::before {
+        top: 10px;
+    }
+
+    .case_study .overlay::after {
+        bottom: 10px;
+    }
+
+    /* end Case Study  */
+
+    /* Pricing Plans  */
+    .pricing {
+        padding: 0 35px;
+        padding-top: 95px;
+    }
+
+    .pricing .pricing_cards {
+        flex-direction: column;
+    }
+
+    .pricing .card {
+        width: 225px;
+    }
+
+    .pricing .card .card_content {
+        height: 250px;
+        padding-top: 20px;
+    }
+
+    /* end Pricing Plans  */
+
+    /* our team  */
+    .ourteam {
+        padding: 0 35px;
+        padding-top: 95px;
+
+    }
+
+    .ourteam .team-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .ourteam .team-card {
+        height: 406px;
+    }
+
+    .ourteam .team-card img {
+        height: 208px;
+    }
+
+    /* end our team  */
+
+    /* image slider  */
+    .image-slider {
+        width: 225px;
+        padding: 0 35px;
+        padding-top: 95px;
+
+    }
+
+    /* end image slider  */
+
+    /* testimonial */
+
+    .testimonial {
+        padding: 0 35px;
+        padding-top: 95px;
+    }
+
+    .testimonial .clouds {
+        flex-direction: column;
+    }
+
+    .testimonial .cloud1 {
+        width: 160px;
+        height: 140px;
+        position: relative;
+        top: 80px;
+        left: 35px;
+    }
+
+    .testimonial .cloud2 {
+        width: 230px;
+        height: 190px;
+    }
+
+    .testimonial .cloud2 p {
+        position: relative;
+        top: 40px;
+        left: 10px;
+        font-size: 15px;
+    }
+
+    .testimonial .cloud1::after {
+        font-size: 160px;
+    }
+
+    .testimonial .cloud2 .slider-dots {
+        display: none;
+    }
+
+    /* end testimonial */
+
+    /* Quote  */
+    .quote {
+        padding: 0 35px;
+        padding-top: 95px;
+
+    }
+
+    .quote input[type="text"],
+    .quote input[type="email"],
+    .quote input[type="tel"],
+    .quote input[type="url"] {
+        width: 240px;
+        height: 65px;
+        padding-left: 32px;
+    }
+
+    .gh {
+        flex-direction: column;
+    }
+
+    .quote textarea {
+        width: 240px;
+        height: 121px;
+    }
+
+    .quote input[type="submit"] {
+        width: 240px;
+    }
+
+    /* end Quote  */
+
+    /* contact  */
+    .contact {
+        padding: 80px 35px;
+        margin-top: 95px;
+    }
+
+    .contact .contact-container {
+        flex-direction: column;
+        justify-content: flex-start;
+        align-items: start;
+        gap: 58px;
+    }
+
+    /* end contact  */
+
+    /* footer  */
+    footer {
+        padding: 0 40px;
+        padding-top: 15px;
+        padding-bottom: 32px;
+    }
+
+    footer .footer-container {
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 25px;
+    }
+
+    footer .footer-container h3 {
+        text-align: center;
+    }
+
+    footer .go_back {
+        width: 40px;
+        height: 40px;
+        position: fixed;
+        left: 240px;
+        bottom: 20px;
+    }
+
+    /*end  footer  */
+}
+
+
+
+@media (min-width:321px) and (max-width:340px) {
+
+    /* nav  */
+    nav {
+        padding: 0 30px;
+        height: 64px;
+    }
+
+    nav ul {
+        display: none;
+    }
+
+    .menu-icon {
+        display: flex;
+    }
+
+    /* end nav  */
+
+    /* hero  */
+    .hero {
+        padding: 0 28px;
+        padding-top: 160px;
+        flex-direction: column;
+    }
+
+    .hero img {
+        width: 270px;
+    }
+
+    .hero .text-container .text {
+        font-size: 23px;
+    }
+
+    .hero .text-container .animation-text {
+        height: 120px;
+
+    }
+
+    .hero .text-container .animation-text li {
+        font-size: 23px;
+    }
+
+    /* end hero  */
+
+    /* services  */
+
+    .services {
+        padding: 95px 28px;
+    }
+
+    .services .services_container {
+        flex-direction: column;
+    }
+
+    .services h2 {
+        font-size: 32px;
+    }
+
+    .services img {
+        width: 100px;
+        height: 100px;
+    }
+
+    /* end services  */
+
+    /* search engin  */
+
+    .search_engin {
+        padding: 0 28px;
+        padding-top: 95px;
+        flex-direction: column;
+    }
+
+    /* end search engin  */
+
+    /* Case Study  */
+    .case_study {
+        padding: 0 28px;
+        padding-top: 95px;
+    }
+
+    .case_study .images {
+        grid-template-columns: 1fr;
+    }
+
+    .case_study .overlay h4 {
+        font-size: 20px;
+    }
+
+    .case_study .overlay::before {
+        top: 10px;
+    }
+
+    .case_study .overlay::after {
+        bottom: 10px;
+    }
+
+    /* end Case Study  */
+
+    /* Pricing Plans  */
+    .pricing {
+        padding: 0 28px;
+        padding-top: 95px;
+    }
+
+    .pricing .pricing_cards {
+        flex-direction: column;
+    }
+
+    .pricing .card {
+        width: 240px;
+        margin: 0 auto;
+    }
+
+    .pricing .card .card_content {
+        height: 250px;
+        padding-top: 20px;
+    }
+
+    /* end Pricing Plans  */
+
+    /* our team  */
+    .ourteam {
+        padding: 0 28px;
+        padding-top: 95px;
+
+    }
+
+    .ourteam .team-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .ourteam .team-card {
+        height: 406px;
+        width: 234px;
+        margin: 0 auto;
+    }
+
+    .ourteam .team-card img {
+        height: 208px;
+    }
+
+    /* end our team  */
+
+    /* image slider  */
+    .image-slider {
+        width: 225px;
+        padding: 0 28px;
+        padding-top: 95px;
+
+    }
+
+    /* end image slider  */
+
+    /* testimonial */
+
+    .testimonial {
+        padding: 0 36px;
+        padding-top: 95px;
+    }
+
+    .testimonial .clouds {
+        flex-direction: column;
+    }
+
+    .testimonial .cloud1 {
+        width: 150px;
+        height: 140px;
+        position: relative;
+        top: 80px;
+        left: 50px;
+    }
+
+    .testimonial .cloud2 {
+        width: 230px;
+        height: 190px;
+        position: relative;
+        left: 10px;
+    }
+
+    .testimonial .cloud2 p {
+        position: relative;
+        top: 40px;
+        left: 10px;
+        font-size: 15px;
+    }
+
+    .testimonial .cloud1::after {
+        font-size: 160px;
+    }
+
+    .testimonial .cloud2 .slider-dots {
+        display: none;
+    }
+
+    /* end testimonial */
+
+    /* Quote  */
+    .quote {
+        padding: 0 28px;
+        padding-top: 95px;
+
+    }
+
+    .quote input[type="text"],
+    .quote input[type="email"],
+    .quote input[type="tel"],
+    .quote input[type="url"] {
+        width: 250px;
+        height: 65px;
+        padding-left: 32px;
+
+    }
+
+    .gh {
+        flex-direction: column;
+    }
+
+    .quote textarea {
+        width: 250px;
+        height: 121px;
+    }
+
+    .quote input[type="submit"] {
+        width: 250px;
+
+    }
+
+    /* end Quote  */
+
+    /* contact  */
+    .contact {
+        padding: 80px 28px;
+        margin-top: 95px;
+    }
+
+    .contact .contact-container {
+        flex-direction: column;
+        justify-content: flex-start;
+        align-items: start;
+        gap: 58px;
+    }
+
+    /* end contact  */
+
+    /* footer  */
+    footer {
+        padding: 0 28px;
+        padding-top: 15px;
+        padding-bottom: 32px;
+    }
+
+    footer .footer-container {
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 25px;
+    }
+
+    footer .footer-container h3 {
+        text-align: center;
+    }
+
+    footer .go_back {
+        width: 40px;
+        height: 40px;
+        position: fixed;
+        left: 250px;
+        bottom: 20px;
+    }
+
+    /*end  footer  */
+}
+
+
+@media (min-width:341px) and (max-width:370px) {
+
+    /* nav  */
+    nav {
+        padding: 0 40px;
+        height: 64px;
+    }
+
+    nav ul {
+        display: none;
+    }
+
+    .menu-icon {
+        display: flex;
+    }
+
+    /* end nav  */
+
+    /* hero  */
+    .hero {
+        padding: 0 40px;
+        padding-top: 160px;
+        flex-direction: column;
+    }
+
+    .hero img {
+        width: 300px;
+    }
+
+    .hero .text-container .text {
+        font-size: 23px;
+    }
+
+    .hero .text-container .animation-text {
+        height: 120px;
+
+    }
+
+    .hero .text-container .animation-text li {
+        font-size: 23px;
+    }
+
+    /* end hero  */
+
+    /* services  */
+
+    .services {
+        padding: 95px 40px;
+    }
+
+    .services .services_container {
+        flex-direction: column;
+    }
+
+    .services h2 {
+        font-size: 32px;
+    }
+
+    .services img {
+        width: 100px;
+        height: 100px;
+    }
+
+    /* end services  */
+
+    /* search engin  */
+
+    .search_engin {
+        padding: 0 40px;
+        padding-top: 95px;
+        flex-direction: column;
+    }
+
+    /* end search engin  */
+
+    /* Case Study  */
+    .case_study {
+        padding: 0 40px;
+        padding-top: 95px;
+    }
+
+    .case_study .images {
+        grid-template-columns: 1fr;
+    }
+
+    .case_study .images .image-container {
+        position: relative;
+        max-width: 2850px;
+        max-height: 270px;
+        overflow: hidden;
+        cursor: pointer;
+    }
+
+    .case_study .overlay h4 {
+        font-size: 20px;
+    }
+
+    .case_study .overlay::before {
+        top: 10px;
+    }
+
+    .case_study .overlay::after {
+        bottom: 10px;
+    }
+
+    /* end Case Study  */
+
+    /* Pricing Plans  */
+    .pricing {
+        padding: 0 40px;
+        padding-top: 95px;
+    }
+
+    .pricing .pricing_cards {
+        flex-direction: column;
+    }
+
+    .pricing .card {
+        width: 258px;
+        margin: 0 auto;
+    }
+
+    .pricing .card .card_content {
+        height: 250px;
+        padding-top: 20px;
+    }
+
+    /* end Pricing Plans  */
+
+    /* our team  */
+    .ourteam {
+        padding: 0 40px;
+        padding-top: 95px;
+
+    }
+
+    .ourteam .team-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .ourteam .team-card {
+        width: 275px;
+        height: 406px;
+        margin: 0 auto;
+    }
+
+    .ourteam .team-card img {
+        height: 222px;
+    }
+
+    /* end our team  */
+
+    /* image slider  */
+    .image-slider {
+        width: 225px;
+        padding: 0 40px;
+        padding-top: 95px;
+
+    }
+
+    /* end image slider  */
+
+    /* testimonial */
+
+    .testimonial {
+        padding: 0 10px;
+        padding-top: 95px;
+    }
+
+    .testimonial .clouds {
+        flex-direction: column;
+    }
+
+    .testimonial .cloud1 {
+        width: 180px;
+        height: 160px;
+        position: relative;
+        top: 80px;
+        left: 72px;
+    }
+
+    .testimonial .cloud2 {
+        width: 260px;
+        height: 190px;
+        position: relative;
+        left: 32px;
+    }
+
+    .testimonial .cloud2 p {
+        position: relative;
+        top: 40px;
+        left: 10px;
+        font-size: 16px;
+    }
+
+    .testimonial .cloud1::after {
+        font-size: 180px;
+    }
+
+    .testimonial .cloud2 .slider-dots {
+        display: none;
+    }
+
+    /* end testimonial */
+
+    /* Quote  */
+    .quote {
+        padding: 0 40px;
+        padding-top: 95px;
+
+    }
+
+    .quote input[type="text"],
+    .quote input[type="email"],
+    .quote input[type="tel"],
+    .quote input[type="url"] {
+        width: 260px;
+        height: 65px;
+        padding-left: 32px;
+    }
+
+    .gh {
+        flex-direction: column;
+    }
+
+    .quote textarea {
+        width: 260px;
+        height: 121px;
+    }
+
+    .quote input[type="submit"] {
+        width: 260px;
+    }
+
+    /* end Quote  */
+
+    /* contact  */
+    .contact {
+        padding: 80px 40px;
+        margin-top: 95px;
+    }
+
+    .contact .contact-container {
+        flex-direction: column;
+        justify-content: flex-start;
+        align-items: start;
+        gap: 58px;
+    }
+
+    /* end contact  */
+
+    /* footer  */
+    footer {
+        padding: 0 20px;
+        padding-top: 15px;
+        padding-bottom: 32px;
+    }
+
+    footer .footer-container {
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 25px;
+    }
+
+    footer .footer-container h3 {
+        text-align: center;
+    }
+
+    footer .go_back {
+        width: 40px;
+        height: 40px;
+        position: fixed;
+        left: 285px;
+        bottom: 20px;
+    }
+
+    /*end  footer  */
+}
+
+
+
+@media (min-width:371px) and (max-width:390px) {
+
+    /* nav  */
+    nav {
+        padding: 0 35px;
+        height: 64px;
+    }
+
+    nav ul {
+        display: none;
+    }
+
+    .menu-icon {
+        display: flex;
+    }
+
+    /* end nav  */
+
+    /* hero  */
+    .hero {
+        padding: 0 35px;
+        padding-top: 160px;
+        flex-direction: column;
+    }
+
+    .hero img {
+        width: 330px;
+    }
+
+    .hero .text-container .text {
+        font-size: 25px;
+    }
+
+    .hero .text-container .animation-text {
+        height: 120px;
+
+    }
+
+    .hero .text-container .animation-text li {
+        font-size: 25px;
+    }
+
+    /* end hero  */
+
+    /* services  */
+
+    .services {
+        padding: 95px 35px;
+    }
+
+    .services .services_container {
+        flex-direction: column;
+    }
+
+    .services h2 {
+        font-size: 32px;
+    }
+
+    .services img {
+        width: 100px;
+        height: 100px;
+    }
+
+    /* end services  */
+
+    /* search engin  */
+
+    .search_engin {
+        padding: 0 35px;
+        padding-top: 95px;
+        flex-direction: column;
+    }
+
+    /* end search engin  */
+
+    /* Case Study  */
+    .case_study {
+        padding: 0 35px;
+        padding-top: 95px;
+    }
+
+    .case_study .images {
+        grid-template-columns: 1fr;
+    }
+
+    .case_study .images .image-container {
+        position: relative;
+        max-width: 2850px;
+        max-height: 270px;
+        overflow: hidden;
+        cursor: pointer;
+    }
+
+    .case_study .overlay h4 {
+        font-size: 20px;
+    }
+
+    .case_study .overlay::before {
+        top: 10px;
+    }
+
+    .case_study .overlay::after {
+        bottom: 10px;
+    }
+
+    /* end Case Study  */
+
+    /* Pricing Plans  */
+    .pricing {
+        padding: 0 35px;
+        padding-top: 95px;
+    }
+
+    .pricing .pricing_cards {
+        flex-direction: column;
+    }
+
+    .pricing .card {
+        width: 270px;
+        margin-left: 20px;
+    }
+
+    .pricing .card .card_content {
+        height: 250px;
+        padding-top: 20px;
+    }
+
+    /* end Pricing Plans  */
+
+    /* our team  */
+    .ourteam {
+        padding: 0 35px;
+        padding-top: 95px;
+
+    }
+
+    .ourteam .team-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .ourteam .team-card {
+        width: 276px;
+        height: 406px;
+        margin: 0 auto;
+    }
+
+    .ourteam .team-card img {
+        width: 100%;
+        height: 255px;
+    }
+
+    /* end our team  */
+
+    /* image slider  */
+    .image-slider {
+        width: 225px;
+        padding: 0 35px;
+        padding-top: 95px;
+
+    }
+
+    /* end image slider  */
+
+    /* testimonial */
+
+    .testimonial {
+        padding: 0 10px;
+        padding-top: 95px;
+    }
+
+    .testimonial .clouds {
+        flex-direction: column;
+    }
+
+    .testimonial .cloud1 {
+        width: 160px;
+        height: 160px;
+        position: relative;
+        top: 80px;
+        left: 102px;
+    }
+
+    .testimonial .cloud2 {
+        width: 300px;
+        height: 190px;
+        position: relative;
+        left: 32px;
+    }
+
+    .testimonial .cloud2 p {
+        position: relative;
+        top: 40px;
+        left: 38px;
+        font-size: 17px;
+    }
+
+    .testimonial .cloud1::after {
+        font-size: 160px;
+    }
+
+    .testimonial .cloud2 .slider-dots {
+        display: none;
+    }
+
+    /* end testimonial */
+
+    /* Quote  */
+    .quote {
+        padding: 0 35px;
+        padding-top: 95px;
+
+    }
+
+    .quote input[type="text"],
+    .quote input[type="email"],
+    .quote input[type="tel"],
+    .quote input[type="url"] {
+        width: 270px;
+        height: 65px;
+        padding-left: 32px;
+    }
+
+    .gh {
+        flex-direction: column;
+    }
+
+    .quote textarea {
+        width: 270px;
+        height: 121px;
+    }
+
+    .quote input[type="submit"] {
+        width: 270px;
+    }
+
+    /* end Quote  */
+
+    /* contact  */
+    .contact {
+        padding: 80px 35px;
+        margin-top: 95px;
+    }
+
+    .contact .contact-container {
+        flex-direction: column;
+        justify-content: flex-start;
+        align-items: start;
+        gap: 58px;
+    }
+
+    /* end contact  */
+
+    /* footer  */
+    footer {
+        padding: 0 35px;
+        padding-top: 15px;
+        padding-bottom: 32px;
+    }
+
+    footer .footer-container {
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 25px;
+    }
+
+    footer .footer-container h3 {
+        text-align: center;
+    }
+
+    footer .go_back {
+        width: 40px;
+        height: 40px;
+        position: fixed;
+        left: 310px;
+        bottom: 20px;
+    }
+
+    /*end  footer  */
+}
+
+@media (min-width:391px) and (max-width:410px) {
+
+    /* nav  */
+    nav {
+        padding: 0 35px;
+        height: 64px;
+    }
+
+    nav ul {
+        display: none;
+    }
+
+    .menu-icon {
+        display: flex;
+    }
+
+    /* end nav  */
+
+    /* hero  */
+    .hero {
+        padding: 0 35px;
+        padding-top: 160px;
+        flex-direction: column;
+    }
+
+    .hero img {
+        width: 320px;
+    }
+
+    .hero .text-container .text {
+        font-size: 30px;
+    }
+
+    .hero .text-container .animation-text {
+        height: 120px;
+
+    }
+
+    .hero .text-container .animation-text li {
+        font-size: 30px;
+    }
+
+    /* end hero  */
+
+    /* services  */
+
+    .services {
+        padding: 95px 35px;
+    }
+
+    .services .services_container {
+        flex-direction: column;
+    }
+
+    .services h2 {
+        font-size: 32px;
+    }
+
+    .services img {
+        width: 100px;
+        height: 100px;
+    }
+
+    /* end services  */
+
+    /* search engin  */
+
+    .search_engin {
+        padding: 0 35px;
+        padding-top: 95px;
+        flex-direction: column;
+    }
+
+    /* end search engin  */
+
+    /* Case Study  */
+    .case_study {
+        padding: 0 35px;
+        padding-top: 95px;
+    }
+
+    .case_study .images {
+        grid-template-columns: 1fr;
+    }
+
+    .case_study .images .image-container {
+        position: relative;
+        max-width: 2850px;
+        max-height: 270px;
+        overflow: hidden;
+        cursor: pointer;
+    }
+
+    .case_study .overlay h4 {
+        font-size: 20px;
+    }
+
+    .case_study .overlay::before {
+        top: 10px;
+    }
+
+    .case_study .overlay::after {
+        bottom: 10px;
+    }
+
+    /* end Case Study  */
+
+    /* Pricing Plans  */
+    .pricing {
+        padding: 0 35px;
+        padding-top: 95px;
+    }
+
+    .pricing .pricing_cards {
+        flex-direction: column;
+    }
+
+    .pricing .card {
+        width: 270px;
+        margin-left: 20px;
+    }
+
+    .pricing .card .card_content {
+        height: 250px;
+        padding-top: 20px;
+    }
+
+    /* end Pricing Plans  */
+
+    /* our team  */
+    .ourteam {
+        padding: 0 35px;
+        padding-top: 95px;
+
+    }
+
+    .ourteam .team-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .ourteam .team-card {
+        width: 290px;
+        height: 406px;
+        margin: 0 auto;
+    }
+
+    .ourteam .team-card img {
+        width: 100%;
+        height: 260px;
+    }
+
+    /* end our team  */
+
+    /* image slider  */
+    .image-slider {
+        width: 263px;
+        padding: 0 35px;
+        padding-top: 95px;
+
+    }
+
+    /* end image slider  */
+
+    /* testimonial */
+
+    .testimonial {
+        padding: 0 20px;
+        padding-top: 95px;
+    }
+
+    .testimonial .clouds {
+        flex-direction: column;
+    }
+
+    .testimonial .cloud1 {
+        width: 160px;
+        height: 160px;
+        position: relative;
+        top: 80px;
+        left: 102px;
+    }
+
+    .testimonial .cloud2 {
+        width: 300px;
+        height: 190px;
+        position: relative;
+        left: 32px;
+    }
+
+    .testimonial .cloud2 p {
+        position: relative;
+        top: 40px;
+        left: 38px;
+        font-size: 17px;
+    }
+
+    .testimonial .cloud1::after {
+        font-size: 160px;
+    }
+
+    .testimonial .cloud2 .slider-dots {
+        display: none;
+    }
+
+    /* end testimonial */
+
+    /* Quote  */
+    .quote {
+        padding: 0 35px;
+        padding-top: 95px;
+    }
+
+    .quote input[type="text"],
+    .quote input[type="email"],
+    .quote input[type="tel"],
+    .quote input[type="url"] {
+        width: 292px;
+        height: 65px;
+        padding-left: 32px;
+    }
+
+    .gh {
+        flex-direction: column;
+    }
+
+    .quote textarea {
+        width: 292px;
+        height: 121px;
+    }
+
+    .quote input[type="submit"] {
+        width: 292px;
+    }
+
+    /* end Quote  */
+
+    /* contact  */
+    .contact {
+        padding: 80px 35px;
+        margin-top: 95px;
+    }
+
+    .contact .contact-container {
+        flex-direction: column;
+        justify-content: flex-start;
+        align-items: start;
+        gap: 58px;
+    }
+
+    /* end contact  */
+
+    /* footer  */
+    footer {
+        padding: 0 35px;
+        padding-top: 15px;
+        padding-bottom: 32px;
+    }
+
+    footer .footer-container {
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 25px;
+    }
+
+    footer .footer-container h3 {
+        text-align: center;
+    }
+
+    footer .go_back {
+        width: 40px;
+        height: 40px;
+        position: fixed;
+        left: 310px;
+        bottom: 20px;
+    }
+
+    /*end  footer  */
+}
+
+
+
+@media (min-width:411px) and (max-width:430px) {
+
+    /* nav  */
+    nav {
+        padding: 0 35px;
+        height: 64px;
+    }
+
+    nav ul {
+        display: none;
+    }
+
+    .menu-icon {
+        display: flex;
+    }
+
+    /* end nav  */
+
+    /* hero  */
+    .hero {
+        padding: 0 35px;
+        padding-top: 160px;
+        flex-direction: column;
+    }
+
+    .hero img {
+        width: 340px;
+    }
+
+    .hero .text-container .text {
+        font-size: 30px;
+    }
+
+    .hero .text-container .animation-text {
+        height: 120px;
+
+    }
+
+    .hero .text-container .animation-text li {
+        font-size: 30px;
+    }
+
+    /* end hero  */
+
+    /* services  */
+
+    .services {
+        padding: 95px 35px;
+    }
+
+    .services .services_container {
+        flex-direction: column;
+    }
+
+    .services h2 {
+        font-size: 32px;
+    }
+
+    .services img {
+        width: 100px;
+        height: 100px;
+    }
+
+    /* end services  */
+
+    /* search engin  */
+
+    .search_engin {
+        padding: 0 35px;
+        padding-top: 95px;
+        flex-direction: column;
+    }
+
+    /* end search engin  */
+
+    /* Case Study  */
+    .case_study {
+        padding: 0 35px;
+        padding-top: 95px;
+    }
+
+    .case_study .images {
+        grid-template-columns: 1fr;
+    }
+
+    .case_study .images .image-container {
+        position: relative;
+        max-width: 2850px;
+        max-height: 270px;
+        overflow: hidden;
+        cursor: pointer;
+    }
+
+    .case_study .overlay h4 {
+        font-size: 20px;
+    }
+
+    .case_study .overlay::before {
+        top: 10px;
+    }
+
+    .case_study .overlay::after {
+        bottom: 10px;
+    }
+
+    /* end Case Study  */
+
+    /* Pricing Plans  */
+    .pricing {
+        padding: 0 35px;
+        padding-top: 95px;
+    }
+
+    .pricing .pricing_cards {
+        flex-direction: column;
+    }
+
+    .pricing .card {
+        width: 307px;
+        margin-left: 20px;
+    }
+
+    .pricing .card .card_content {
+        height: 250px;
+        padding-top: 20px;
+    }
+
+    /* end Pricing Plans  */
+
+    /* our team  */
+    .ourteam {
+        padding: 0 35px;
+        padding-top: 95px;
+
+    }
+
+    .ourteam .team-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .ourteam .team-card {
+        width: 308px;
+        height: 406px;
+        margin: 0 auto;
+    }
+
+    .ourteam .team-card img {
+        width: 100%;
+        height: 260px;
+    }
+
+    /* end our team  */
+
+    /* image slider  */
+    .image-slider {
+        width: 263px;
+        padding: 0 35px;
+        padding-top: 95px;
+
+    }
+
+    /* end image slider  */
+
+    /* testimonial */
+
+    .testimonial {
+        padding: 0 20px;
+        padding-top: 95px;
+    }
+
+    .testimonial .clouds {
+        flex-direction: column;
+    }
+
+    .testimonial .cloud1 {
+        width: 170px;
+        height: 160px;
+        position: relative;
+        top: 80px;
+        left: 102px;
+    }
+
+    .testimonial .cloud2 {
+        width: 310px;
+        height: 190px;
+        position: relative;
+        left: 32px;
+    }
+
+    .testimonial .cloud2 p {
+        position: relative;
+        top: 40px;
+        left: 38px;
+        font-size: 17px;
+    }
+
+    .testimonial .cloud1::after {
+        font-size: 170px;
+    }
+
+    .testimonial .cloud2 .slider-dots {
+        display: none;
+    }
+
+    /* end testimonial */
+
+    /* Quote  */
+    .quote {
+        padding: 0 35px;
+        padding-top: 95px;
+    }
+
+    .quote input[type="text"],
+    .quote input[type="email"],
+    .quote input[type="tel"],
+    .quote input[type="url"] {
+        width: 300px;
+        height: 65px;
+        padding-left: 32px;
+    }
+
+    .gh {
+        flex-direction: column;
+    }
+
+    .quote textarea {
+        width: 300px;
+        height: 121px;
+    }
+
+    .quote input[type="submit"] {
+        width: 300px;
+    }
+
+    /* end Quote  */
+
+    /* contact  */
+    .contact {
+        padding: 80px 35px;
+        margin-top: 95px;
+    }
+
+    .contact .contact-container {
+        flex-direction: column;
+        justify-content: flex-start;
+        align-items: start;
+        gap: 58px;
+    }
+
+    /* end contact  */
+
+    /* footer  */
+    footer {
+        padding: 0 35px;
+        padding-top: 15px;
+        padding-bottom: 32px;
+    }
+
+    footer .footer-container {
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 25px;
+    }
+
+    footer .footer-container h3 {
+        text-align: center;
+    }
+
+    footer .go_back {
+        width: 50px;
+        height: 50px;
+        position: fixed;
+        left: 348px;
+        bottom: 20px;
+    }
+
+    /*end  footer  */
+}
+
+@media (min-width:431px) and (max-width:450px) {
+
+    /* nav  */
+    nav {
+        padding: 0 35px;
+        height: 64px;
+    }
+
+    nav ul {
+        display: none;
+    }
+
+    .menu-icon {
+        display: flex;
+    }
+
+    /* end nav  */
+
+    /* hero  */
+    .hero {
+        padding: 0 35px;
+        padding-top: 160px;
+        flex-direction: column;
+    }
+
+    .hero img {
+        width: 350px;
+    }
+
+    .hero .text-container .text {
+        font-size: 30px;
+    }
+
+    .hero .text-container .animation-text {
+        height: 120px;
+
+    }
+
+    .hero .text-container .animation-text li {
+        font-size: 30px;
+    }
+
+    /* end hero  */
+
+    /* services  */
+
+    .services {
+        padding: 95px 35px;
+    }
+
+    .services .services_container {
+        flex-direction: column;
+    }
+
+    .services h2 {
+        font-size: 32px;
+    }
+
+    .services img {
+        width: 100px;
+        height: 100px;
+    }
+
+    /* end services  */
+
+    /* search engin  */
+
+    .search_engin {
+        padding: 0 35px;
+        padding-top: 95px;
+        flex-direction: column;
+    }
+
+    /* end search engin  */
+
+    /* Case Study  */
+    .case_study {
+        padding: 0 35px;
+        padding-top: 95px;
+    }
+
+    .case_study .images {
+        grid-template-columns: 1fr;
+    }
+
+    .case_study .images .image-container {
+        position: relative;
+        max-width: 2850px;
+        max-height: 270px;
+        overflow: hidden;
+        cursor: pointer;
+    }
+
+    .case_study .overlay h4 {
+        font-size: 20px;
+    }
+
+    .case_study .overlay::before {
+        top: 10px;
+    }
+
+    .case_study .overlay::after {
+        bottom: 10px;
+    }
+
+    /* end Case Study  */
+
+    /* Pricing Plans  */
+    .pricing {
+        padding: 0 35px;
+        padding-top: 95px;
+    }
+
+    .pricing .pricing_cards {
+        flex-direction: column;
+    }
+
+    .pricing .card {
+        width: 309px;
+        margin-left: 20px;
+    }
+
+    .pricing .card .card_content {
+        height: 250px;
+        padding-top: 20px;
+    }
+
+    /* end Pricing Plans  */
+
+    /* our team  */
+    .ourteam {
+        padding: 0 35px;
+        padding-top: 95px;
+
+    }
+
+    .ourteam .team-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .ourteam .team-card {
+        width: 309px;
+        height: 406px;
+        margin: 0 auto;
+    }
+
+    .ourteam .team-card img {
+        width: 100%;
+        height: 285px;
+    }
+
+    /* end our team  */
+
+    /* image slider  */
+    .image-slider {
+        width: 309px;
+        padding: 0 35px;
+        padding-top: 95px;
+
+    }
+
+    /* end image slider  */
+
+    /* testimonial */
+
+    .testimonial {
+        padding: 0 25px;
+        padding-top: 95px;
+    }
+
+    .testimonial .clouds {
+        flex-direction: column;
+    }
+
+    .testimonial .cloud1 {
+        width: 160px;
+        height: 160px;
+        position: relative;
+        top: 80px;
+        left: 102px;
+    }
+
+    .testimonial .cloud2 {
+        width: 300px;
+        height: 190px;
+        position: relative;
+        left: 32px;
+    }
+
+    .testimonial .cloud2 p {
+        position: relative;
+        top: 40px;
+        left: 38px;
+        font-size: 17px;
+    }
+
+    .testimonial .cloud1::after {
+        font-size: 160px;
+    }
+
+    .testimonial .cloud2 .slider-dots {
+        display: none;
+    }
+
+    /* end testimonial */
+
+    /* Quote  */
+    .quote {
+        padding: 0 35px;
+        padding-top: 95px;
+
+    }
+
+    .quote input[type="text"],
+    .quote input[type="email"],
+    .quote input[type="tel"],
+    .quote input[type="url"] {
+        width: 309px;
+        height: 65px;
+        padding-left: 32px;
+    }
+
+    .gh {
+        flex-direction: column;
+    }
+
+    .quote textarea {
+        width: 309px;
+        height: 121px;
+    }
+
+    .quote input[type="submit"] {
+        width: 309px;
+    }
+
+    /* end Quote  */
+
+    /* contact  */
+    .contact {
+        padding: 80px 35px;
+        margin-top: 95px;
+    }
+
+    .contact .contact-container {
+        flex-direction: column;
+        justify-content: flex-start;
+        align-items: start;
+        gap: 58px;
+    }
+
+    /* end contact  */
+
+    /* footer  */
+    footer {
+        padding: 0 35px;
+        padding-top: 15px;
+        padding-bottom: 32px;
+    }
+
+    footer .footer-container {
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 25px;
+    }
+
+    footer .footer-container h3 {
+        text-align: center;
+    }
+
+    footer .go_back {
+        width: 50px;
+        height: 50px;
+        position: fixed;
+        left: 345px;
+        bottom: 20px;
+    }
+
+    /*end  footer  */
+}
+
+@media (min-width:391px) and (max-width:410px) {
+
+    /* nav  */
+    nav {
+        padding: 0 35px;
+        height: 64px;
+    }
+
+    nav ul {
+        display: none;
+    }
+
+    .menu-icon {
+        display: flex;
+    }
+
+    /* end nav  */
+
+    /* hero  */
+    .hero {
+        padding: 0 35px;
+        padding-top: 160px;
+        flex-direction: column;
+    }
+
+    .hero img {
+        width: 320px;
+    }
+
+    .hero .text-container .text {
+        font-size: 30px;
+    }
+
+    .hero .text-container .animation-text {
+        height: 120px;
+
+    }
+
+    .hero .text-container .animation-text li {
+        font-size: 30px;
+    }
+
+    /* end hero  */
+
+    /* services  */
+
+    .services {
+        padding: 95px 35px;
+    }
+
+    .services .services_container {
+        flex-direction: column;
+    }
+
+    .services h2 {
+        font-size: 32px;
+    }
+
+    .services img {
+        width: 100px;
+        height: 100px;
+    }
+
+    /* end services  */
+
+    /* search engin  */
+
+    .search_engin {
+        padding: 0 35px;
+        padding-top: 95px;
+        flex-direction: column;
+    }
+
+    /* end search engin  */
+
+    /* Case Study  */
+    .case_study {
+        padding: 0 35px;
+        padding-top: 95px;
+    }
+
+    .case_study .images {
+        grid-template-columns: 1fr;
+    }
+
+    .case_study .images .image-container {
+        position: relative;
+        max-width: 2850px;
+        max-height: 270px;
+        overflow: hidden;
+        cursor: pointer;
+    }
+
+    .case_study .overlay h4 {
+        font-size: 20px;
+    }
+
+    .case_study .overlay::before {
+        top: 10px;
+    }
+
+    .case_study .overlay::after {
+        bottom: 10px;
+    }
+
+    /* end Case Study  */
+
+    /* Pricing Plans  */
+    .pricing {
+        padding: 0 35px;
+        padding-top: 95px;
+    }
+
+    .pricing .pricing_cards {
+        flex-direction: column;
+    }
+
+    .pricing .card {
+        width: 270px;
+        margin-left: 20px;
+    }
+
+    .pricing .card .card_content {
+        height: 250px;
+        padding-top: 20px;
+    }
+
+    /* end Pricing Plans  */
+
+    /* our team  */
+    .ourteam {
+        padding: 0 35px;
+        padding-top: 95px;
+
+    }
+
+    .ourteam .team-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .ourteam .team-card {
+        width: 290px;
+        height: 406px;
+        margin: 0 auto;
+    }
+
+    .ourteam .team-card img {
+        width: 100%;
+        height: 260px;
+    }
+
+    /* end our team  */
+
+    /* image slider  */
+    .image-slider {
+        width: 263px;
+        padding: 0 35px;
+        padding-top: 95px;
+
+    }
+
+    /* end image slider  */
+
+    /* testimonial */
+
+    .testimonial {
+        padding: 0 20px;
+        padding-top: 95px;
+    }
+
+    .testimonial .clouds {
+        flex-direction: column;
+    }
+
+    .testimonial .cloud1 {
+        width: 160px;
+        height: 160px;
+        position: relative;
+        top: 80px;
+        left: 102px;
+    }
+
+    .testimonial .cloud2 {
+        width: 300px;
+        height: 190px;
+        position: relative;
+        left: 32px;
+    }
+
+    .testimonial .cloud2 p {
+        position: relative;
+        top: 40px;
+        left: 38px;
+        font-size: 17px;
+    }
+
+    .testimonial .cloud1::after {
+        font-size: 160px;
+    }
+
+    .testimonial .cloud2 .slider-dots {
+        display: none;
+    }
+
+    /* end testimonial */
+
+    /* Quote  */
+    .quote {
+        padding: 0 35px;
+        padding-top: 95px;
+    }
+
+    .quote input[type="text"],
+    .quote input[type="email"],
+    .quote input[type="tel"],
+    .quote input[type="url"] {
+        width: 292px;
+        height: 65px;
+        padding-left: 32px;
+    }
+
+    .gh {
+        flex-direction: column;
+    }
+
+    .quote textarea {
+        width: 292px;
+        height: 121px;
+    }
+
+    .quote input[type="submit"] {
+        width: 292px;
+    }
+
+    /* end Quote  */
+
+    /* contact  */
+    .contact {
+        padding: 80px 35px;
+        margin-top: 95px;
+    }
+
+    .contact .contact-container {
+        flex-direction: column;
+        justify-content: flex-start;
+        align-items: start;
+        gap: 58px;
+    }
+
+    /* end contact  */
+
+    /* footer  */
+    footer {
+        padding: 0 35px;
+        padding-top: 15px;
+        padding-bottom: 32px;
+    }
+
+    footer .footer-container {
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 25px;
+    }
+
+    footer .footer-container h3 {
+        text-align: center;
+    }
+
+    footer .go_back {
+        width: 40px;
+        height: 40px;
+        position: fixed;
+        left: 310px;
+        bottom: 20px;
+    }
+
+    /*end  footer  */
+}
+
+
+
+@media (min-width:411px) and (max-width:430px) {
+
+    /* nav  */
+    nav {
+        padding: 0 35px;
+        height: 64px;
+    }
+
+    nav ul {
+        display: none;
+    }
+
+    .menu-icon {
+        display: flex;
+    }
+
+    /* end nav  */
+
+    /* hero  */
+    .hero {
+        padding: 0 35px;
+        padding-top: 160px;
+        flex-direction: column;
+    }
+
+    .hero img {
+        width: 340px;
+    }
+
+    .hero .text-container .text {
+        font-size: 30px;
+    }
+
+    .hero .text-container .animation-text {
+        height: 120px;
+
+    }
+
+    .hero .text-container .animation-text li {
+        font-size: 30px;
+    }
+
+    /* end hero  */
+
+    /* services  */
+
+    .services {
+        padding: 95px 35px;
+    }
+
+    .services .services_container {
+        flex-direction: column;
+    }
+
+    .services h2 {
+        font-size: 32px;
+    }
+
+    .services img {
+        width: 100px;
+        height: 100px;
+    }
+
+    /* end services  */
+
+    /* search engin  */
+
+    .search_engin {
+        padding: 0 35px;
+        padding-top: 95px;
+        flex-direction: column;
+    }
+
+    /* end search engin  */
+
+    /* Case Study  */
+    .case_study {
+        padding: 0 35px;
+        padding-top: 95px;
+    }
+
+    .case_study .images {
+        grid-template-columns: 1fr;
+    }
+
+    .case_study .images .image-container {
+        position: relative;
+        max-width: 2850px;
+        max-height: 270px;
+        overflow: hidden;
+        cursor: pointer;
+    }
+
+    .case_study .overlay h4 {
+        font-size: 20px;
+    }
+
+    .case_study .overlay::before {
+        top: 10px;
+    }
+
+    .case_study .overlay::after {
+        bottom: 10px;
+    }
+
+    /* end Case Study  */
+
+    /* Pricing Plans  */
+    .pricing {
+        padding: 0 35px;
+        padding-top: 95px;
+    }
+
+    .pricing .pricing_cards {
+        flex-direction: column;
+    }
+
+    .pricing .card {
+        width: 307px;
+        margin-left: 20px;
+    }
+
+    .pricing .card .card_content {
+        height: 250px;
+        padding-top: 20px;
+    }
+
+    /* end Pricing Plans  */
+
+    /* our team  */
+    .ourteam {
+        padding: 0 35px;
+        padding-top: 95px;
+
+    }
+
+    .ourteam .team-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .ourteam .team-card {
+        width: 308px;
+        height: 406px;
+        margin: 0 auto;
+    }
+
+    .ourteam .team-card img {
+        width: 100%;
+        height: 260px;
+    }
+
+    /* end our team  */
+
+    /* image slider  */
+    .image-slider {
+        width: 263px;
+        padding: 0 35px;
+        padding-top: 95px;
+
+    }
+
+    /* end image slider  */
+
+    /* testimonial */
+
+    .testimonial {
+        padding: 0 20px;
+        padding-top: 95px;
+    }
+
+    .testimonial .clouds {
+        flex-direction: column;
+    }
+
+    .testimonial .cloud1 {
+        width: 170px;
+        height: 160px;
+        position: relative;
+        top: 80px;
+        left: 102px;
+    }
+
+    .testimonial .cloud2 {
+        width: 310px;
+        height: 190px;
+        position: relative;
+        left: 32px;
+    }
+
+    .testimonial .cloud2 p {
+        position: relative;
+        top: 40px;
+        left: 38px;
+        font-size: 17px;
+    }
+
+    .testimonial .cloud1::after {
+        font-size: 170px;
+    }
+
+    .testimonial .cloud2 .slider-dots {
+        display: none;
+    }
+
+    /* end testimonial */
+
+    /* Quote  */
+    .quote {
+        padding: 0 35px;
+        padding-top: 95px;
+    }
+
+    .quote input[type="text"],
+    .quote input[type="email"],
+    .quote input[type="tel"],
+    .quote input[type="url"] {
+        width: 300px;
+        height: 65px;
+        padding-left: 32px;
+    }
+
+    .gh {
+        flex-direction: column;
+    }
+
+    .quote textarea {
+        width: 300px;
+        height: 121px;
+    }
+
+    .quote input[type="submit"] {
+        width: 300px;
+    }
+
+    /* end Quote  */
+
+    /* contact  */
+    .contact {
+        padding: 80px 35px;
+        margin-top: 95px;
+    }
+
+    .contact .contact-container {
+        flex-direction: column;
+        justify-content: flex-start;
+        align-items: start;
+        gap: 58px;
+    }
+
+    /* end contact  */
+
+    /* footer  */
+    footer {
+        padding: 0 35px;
+        padding-top: 15px;
+        padding-bottom: 32px;
+    }
+
+    footer .footer-container {
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 25px;
+    }
+
+    footer .footer-container h3 {
+        text-align: center;
+    }
+
+    footer .go_back {
+        width: 50px;
+        height: 50px;
+        position: fixed;
+        left: 348px;
+        bottom: 20px;
+    }
+
+    /*end  footer  */
+}
+
+@media (min-width:451px) and (max-width:460px) {
+
+    /* nav  */
+    nav {
+        padding: 0 35px;
+        height: 64px;
+    }
+
+    nav ul {
+        display: none;
+    }
+
+    .menu-icon {
+        display: flex;
+    }
+
+    /* end nav  */
+
+    /* hero  */
+    .hero {
+        padding: 0 35px;
+        padding-top: 160px;
+        flex-direction: column;
+    }
+
+    .hero img {
+        width: 360px;
+    }
+
+    .hero .text-container .text {
+        font-size: 30px;
+    }
+
+    .hero .text-container .animation-text {
+        height: 120px;
+
+    }
+
+    .hero .text-container .animation-text li {
+        font-size: 30px;
+    }
+
+    /* end hero  */
+
+    /* services  */
+
+    .services {
+        padding: 95px 35px;
+    }
+
+    .services .services_container {
+        flex-direction: column;
+    }
+
+    .services h2 {
+        font-size: 32px;
+    }
+
+    .services img {
+        width: 100px;
+        height: 100px;
+    }
+
+    /* end services  */
+
+    /* search engin  */
+
+    .search_engin {
+        padding: 0 35px;
+        padding-top: 95px;
+        flex-direction: column;
+    }
+
+    /* end search engin  */
+
+    /* Case Study  */
+    .case_study {
+        padding: 0 35px;
+        padding-top: 95px;
+    }
+
+    .case_study .images {
+        grid-template-columns: 1fr;
+    }
+
+    .case_study .images .image-container {
+        position: relative;
+        max-width: 2850px;
+        max-height: 270px;
+        overflow: hidden;
+        cursor: pointer;
+    }
+
+    .case_study .overlay h4 {
+        font-size: 20px;
+    }
+
+    .case_study .overlay::before {
+        top: 10px;
+    }
+
+    .case_study .overlay::after {
+        bottom: 10px;
+    }
+
+    /* end Case Study  */
+
+    /* Pricing Plans  */
+    .pricing {
+        padding: 0 45px;
+        padding-top: 95px;
+    }
+
+    .pricing .pricing_cards {
+        flex-direction: column;
+    }
+
+    .pricing .card {
+        width: 325px;
+        margin-left: 20px;
+    }
+
+    .pricing .card .card_content {
+        height: 250px;
+        padding-top: 20px;
+    }
+
+    /* end Pricing Plans  */
+
+    /* our team  */
+    .ourteam {
+        padding: 0 35px;
+        padding-top: 95px;
+
+    }
+
+    .ourteam .team-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .ourteam .team-card {
+        width: 327px;
+        margin: 0 auto;
+        height: 406px;
+    }
+
+    .ourteam .team-card img {
+        width: 100%;
+        height: 260px;
+    }
+
+    /* end our team  */
+
+    /* image slider  */
+    .image-slider {
+        width: 322px;
+        padding: 0 35px;
+        padding-top: 95px;
+
+    }
+
+    /* end image slider  */
+
+    /* testimonial */
+
+    .testimonial {
+        padding: 0 50px;
+        padding-top: 95px;
+    }
+
+    .testimonial .clouds {
+        flex-direction: column;
+    }
+
+    .testimonial .cloud2 .slider-dots {
+        display: none;
+    }
+
+    /* end testimonial */
+
+    /* Quote  */
+    .quote {
+        padding: 0 35px;
+        padding-top: 95px;
+    }
+
+    .quote input[type="text"],
+    .quote input[type="email"],
+    .quote input[type="tel"],
+    .quote input[type="url"] {
+        width: 324px;
+        height: 65px;
+        padding-left: 32px;
+    }
+
+
+
+    .quote textarea {
+        width: 324px;
+        height: 121px;
+
+    }
+
+    .quote input[type="submit"] {
+        width: 324px;
+
+    }
+
+    .gh {
+        flex-direction: column;
+    }
+
+    /* end Quote  */
+
+    /* contact  */
+    .contact {
+        padding: 80px 35px;
+        margin-top: 95px;
+    }
+
+    .contact .contact-container {
+        flex-direction: column;
+        justify-content: flex-start;
+        align-items: start;
+        gap: 58px;
+    }
+
+    /* end contact  */
+
+    /* footer  */
+    footer {
+        padding: 0 35px;
+        padding-top: 15px;
+        padding-bottom: 32px;
+    }
+
+    footer .footer-container {
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 25px;
+    }
+
+    footer .footer-container h3 {
+        text-align: center;
+    }
+
+    footer .go_back {
+        width: 50px;
+        height: 50px;
+        position: fixed;
+        left: 370px;
+        bottom: 20px;
+    }
+
+    /*end  footer  */
+}
